@@ -3,21 +3,485 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio </title>
+    <title>ViceWave Studio | Experiencias digitales con alma de costa</title>
     <!-- Tailwind CSS 4.1.18 por CDN -->
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-    <header>
-        <h2></h2>
-    </header>
+<header class="text-[var(--text)] bg-[var(--surface)] border-b border-[var(--line)] flex flex-row justify-around items-center p-6 md:p-10">
+
+    <!-- Marca del estudio -->
+    <h2 class="font-bold text-xl">ViceWave Studio</h2>
+
+    <!-- Menú móvil: visible únicamente en pantallas pequeñas -->
+    <details class="relative md:hidden">
+
+        <!-- Botón hamburguesa -->
+        <summary class="cursor-pointer list-none text-2xl font-bold">
+            ☰
+        </summary>
+
+        <!-- Contenedor de los enlaces móviles -->
+        <nav class="absolute right-0 top-full mt-4 bg-[var(--surface)] border border-[var(--line)] rounded-xl p-5 flex flex-col gap-5 min-w-48 shadow-lg z-50">
+
+            <a class="navA" href="index.html" aria-current="page">Inicio</a>
+            <a class="navA" href="/paginas/servicios.html">Servicios</a>
+            <a class="navA" href="/paginas/contacto.html">Contacto</a>
+
+        </nav>
+
+    </details>
+
+    <!-- Menú de escritorio: oculto en móvil -->
+    <nav class="hidden md:flex flex-row items-center">
+
+        <a class="mx-5 navA" href="index.html" aria-current="page">Inicio</a>
+        <a class="mx-5 navA" href="/paginas/servicios.html">Servicios</a>
+        <a class="mx-5 navA" href="/paginas/contacto.html">Contacto</a>
+
+    </nav>
+
+</header>
     <main>
+        <section id="hero" class="grid grid-cols-1 md:grid-cols-2 gap-10 p-10 bg-[var(--bg)]">
 
+            <div class="flex flex-col items-center justify-center gap-5">
+                <h2 class="font-extrabold text-5xl text-[var(--text)]">Experiencias digitales</h2>
+                <h2 class="font-extrabold text-5xl text-[var(--accent)]">Con alma de costa</h2>
+                <p class="text-md text-[var(--text)]">Diseñamos marcas, sitios web y recorridos de reserva para restaurantes,clubes de playa, hoteles y eventos</p>
+                <div>
+                <a class="inline-flex items-center justify-center bg-[var(--action-bg)] text-[var(--action-text)] px-8 py-4 rounded-full font-bold hover:scale-105 transition-transform duration-300 focus-visible:outline-2 focus-visible:outline-[var(--focus)] focus-visible:outline-offset-4" href=""><button>hablemos de tu proyecto</button></a>
+                <a class="inline-flex items-center justify-center border border-[var(--line)] text-[var(--accent)] px-8 py-4 rounded-full font-bold hover:bg-[var(--tint)] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-[var(--focus)] focus-visible:outline-offset-4" href=""><button>ver proyectos</button></a>
+                </div>
+            </div>
+            <div>
+                <img class="rounded-2xl" src="/ASSETS/hero.png" alt="Imagen Principal">
+            </div>
+
+        </section>
+        
+            <!-- SECCIÓN: QUÉ HACEMOS -->
+<section id="servicios" class="bg-[var(--bg)] px-6 md:px-12 lg:px-20 py-20">
+
+    <!-- Encabezado de la sección -->
+    <div class="max-w-3xl mb-12">
+
+        <p class="text-[var(--accent)] font-bold uppercase tracking-widest mb-3">
+            Lo que hacemos
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold text-[var(--text)]">
+            Ideas que conectan
+            <span class="italic">con experiencias.</span>
+        </h2>
+
+        <p class="text-[var(--muted)] mt-5 text-lg">
+            Creamos experiencias digitales que ayudan a los negocios
+            a destacar, conectar con sus clientes y crecer.
+        </p>
+
+    </div>
+
+    <!-- Grid de cuatro servicios -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Tarjeta 1 -->
+        <article class="bg-[var(--surface)] border border-[var(--line)] rounded-2xl p-7">
+
+            <span class="text-3xl">✦</span>
+
+            <h3 class="text-xl font-bold text-[var(--text)] mt-5 mb-3">
+                Identidad visual
+            </h3>
+
+            <p class="text-[var(--muted)]">
+                Construimos marcas con personalidad, identidad y una
+                imagen que conecta con su público.
+            </p>
+
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="bg-[var(--surface)] border border-[var(--line)] rounded-2xl p-7">
+
+            <span class="text-3xl">⌘</span>
+
+            <h3 class="text-xl font-bold text-[var(--text)] mt-5 mb-3">
+                Diseño web
+            </h3>
+
+            <p class="text-[var(--muted)]">
+                Diseñamos sitios web modernos, atractivos y adaptables
+                a cualquier dispositivo.
+            </p>
+
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="bg-[var(--surface)] border border-[var(--line)] rounded-2xl p-7">
+
+            <span class="text-3xl">◎</span>
+
+            <h3 class="text-xl font-bold text-[var(--text)] mt-5 mb-3">
+                Experiencias digitales
+            </h3>
+
+            <p class="text-[var(--muted)]">
+                Creamos recorridos digitales sencillos que facilitan
+                la interacción con tus clientes.
+            </p>
+
+        </article>
+
+        <!-- Tarjeta 4 -->
+        <article class="bg-[var(--surface)] border border-[var(--line)] rounded-2xl p-7">
+
+            <span class="text-3xl">↗</span>
+
+            <h3 class="text-xl font-bold text-[var(--text)] mt-5 mb-3">
+                Estrategia digital
+            </h3>
+
+            <p class="text-[var(--muted)]">
+                Transformamos ideas en estrategias para mejorar la
+                presencia digital de tu negocio.
+            </p>
+
+        </article>
+
+    </div>
+
+    </section>
+    <!-- SECCIÓN: DE LA CALLE A LA PANTALLA -->
+<section class="bg-[var(--tint)] px-6 md:px-12 lg:px-20 py-20">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+        <!-- Columna izquierda: contenido -->
+        <div>
+
+            <p class="text-[var(--accent)] font-bold uppercase tracking-widest mb-3">
+                Nuestra esencia
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-[var(--text)] mb-6">
+                De la calle
+                <span class="italic">a la pantalla.</span>
+            </h2>
+
+            <p class="text-[var(--muted)] text-lg mb-5">
+                Creemos que cada negocio tiene una historia que merece
+                ser contada. Nos inspiramos en la energía de la costa,
+                sus colores, su cultura y su manera de conectar personas.
+            </p>
+
+            <p class="text-[var(--muted)] text-lg">
+                Llevamos esa esencia al mundo digital mediante diseños
+                auténticos y experiencias pensadas para las personas.
+            </p>
+
+        </div>
+
+        <!-- Columna derecha: elemento visual -->
+        <div class="min-h-80 rounded-2xl overflow-hidden
+                    bg-gradient-to-br from-[var(--accent)] to-[var(--mint)]
+                    flex items-center justify-center">
+
+            <p class="text-4xl md:text-5xl font-extrabold text-white text-center p-8">
+                Cultura.<br>
+                Diseño.<br>
+                Experiencias.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SECCIÓN: MÉTRICAS -->
+<section class="bg-[var(--bg)] px-6 md:px-12 lg:px-20 py-20">
+
+    <!-- Título -->
+    <div class="text-center max-w-2xl mx-auto mb-12">
+
+        <p class="text-[var(--accent)] font-bold uppercase tracking-widest mb-3">
+            Nuestro impacto
+        </p>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold text-[var(--text)]">
+            Ideas que se convierten en resultados.
+        </h2>
+
+    </div>
+
+    <!-- Distribución de métricas -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+
+        <div>
+            <p class="text-4xl md:text-5xl font-extrabold text-[var(--accent)]">
+                25+
+            </p>
+            <p class="text-[var(--muted)] mt-3">
+                Proyectos creativos
+            </p>
+        </div>
+
+        <div>
+            <p class="text-4xl md:text-5xl font-extrabold text-[var(--accent)]">
+                15+
+            </p>
+            <p class="text-[var(--muted)] mt-3">
+                Marcas acompañadas
+            </p>
+        </div>
+
+        <div>
+            <p class="text-4xl md:text-5xl font-extrabold text-[var(--accent)]">
+                100%
+            </p>
+            <p class="text-[var(--muted)] mt-3">
+                Creatividad
+            </p>
+        </div>
+
+        <div>
+            <p class="text-4xl md:text-5xl font-extrabold text-[var(--accent)]">
+                24/7
+            </p>
+            <p class="text-[var(--muted)] mt-3">
+                Presencia digital
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- SECCIÓN: PROYECTOS -->
+<section id="proyectos" class="bg-[var(--tint)] px-6 md:px-12 lg:px-20 py-20">
+
+    <!-- Encabezado -->
+    <div class="flex flex-col md:flex-row md:items-end
+                justify-between gap-6 mb-12">
+
+        <div>
+
+            <p class="text-[var(--accent)] font-bold uppercase tracking-widest mb-3">
+                Nuestro trabajo
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-[var(--text)]">
+                Proyectos con identidad.
+            </h2>
+
+        </div>
+
+        <a href="paginas/servicios.html"
+           class="text-[var(--accent)] font-bold underline underline-offset-4">
+            Conoce nuestros servicios →
+        </a>
+
+    </div>
+
+    <!-- Grid de proyectos -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+        <!-- Proyecto 1 -->
+        <article class="bg-[var(--surface)] rounded-2xl overflow-hidden">
+
+            <div class="h-56 bg-gradient-to-br from-orange-300 to-pink-400
+                        flex items-center justify-center">
+
+                <span class="text-white text-3xl font-extrabold">
+                    OCEAN CLUB
+                </span>
+
+            </div>
+
+            <div class="p-6">
+
+               
+
+                <h3 class="text-2xl font-bold text-[var(--text)] mt-2">
+                    Ocean club
+                </h3>
+
+                <p class="text-[var(--muted)] mt-3">
+                    identidad, web y reservas para un club de playa
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="bg-[var(--surface)] rounded-2xl overflow-hidden">
+
+            <div class="h-56 bg-gradient-to-br from-teal-400 to-blue-700
+                        flex items-center justify-center">
+
+                <span class="text-white text-3xl font-extrabold">
+                    BAHIA VISTRO
+                </span>
+
+            </div>
+
+            <div class="p-6">
+
+
+                <h3 class="text-2xl font-bold text-[var(--text)] mt-2">
+                    Bahia vistro
+                </h3>
+
+                <p class="text-[var(--muted)] mt-3">
+                    Identidad y carta digital para un restaurante frente al mar
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="bg-[var(--surface)] rounded-2xl overflow-hidden">
+
+            <div class="h-56 bg-gradient-to-br from-purple-500 to-pink-500
+                        flex items-center justify-center">
+
+                <span class="text-white text-3xl font-extrabold">
+                    COAST FEST
+                </span>
+
+            </div>
+
+            <div class="p-6">
+
+
+                <h3 class="text-2xl font-bold text-[var(--text)] mt-2">
+                    Coast fest
+                </h3>
+
+                <p class="text-[var(--muted)] mt-3">
+                    Campaña, cartelera y entradas para un festival
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <!-- Testimonio -->
+    <div class="max-w-3xl mx-auto mt-20 text-center">
+
+        <p class="text-[var(--accent)] font-bold uppercase tracking-widest mb-5">
+            Lo que dicen nuestros clientes
+        </p>
+
+        <blockquote class="text-2xl md:text-3xl italic text-[var(--text)]">
+            "Lograron transformar nuestra esencia en una experiencia
+            digital que realmente representa nuestra marca."
+        </blockquote>
+
+        <p class="text-[var(--muted)] mt-6 font-bold">
+            Cliente de ViceWave Studio
+        </p>
+
+    </div>
+
+</section>
+<!-- SECCIÓN: LLAMADA A LA ACCIÓN -->
+<section class="bg-[var(--action-bg)] px-6 md:px-12 lg:px-20 py-20">
+
+    <div class="bg-[var(--action-bg)] rounded-3xl p-10 md:p-16
+                text-center">
+
+        <p class="text-[var(--action-text)] font-bold uppercase tracking-widest mb-4">
+            Hagamos algo increíble
+        </p>
+
+        <h2 class="text-4xl md:text-6xl font-extrabold
+                   text-[var(--action-text)] max-w-3xl mx-auto">
+
+            Tu próxima historia comienza aquí.
+
+        </h2>
+
+        <p class="text-[var(--action-text)] mt-6 max-w-xl mx-auto">
+            Cuéntanos tu idea y construyamos juntos una experiencia
+            digital que conecte con tus clientes.
+        </p>
+
+        <a href="paginas/contacto.html#formulario"
+           class="inline-flex items-center justify-center
+                  bg-[var(--surface)] text-[var(--text)]
+                  px-8 py-4 rounded-full font-bold mt-8
+                  hover:scale-105 transition-transform duration-300
+                  focus-visible:outline-2
+                  focus-visible:outline-[var(--focus)]
+                  focus-visible:outline-offset-4">
+
+            Hablemos de tu proyecto →
+
+        </a>
+
+    </div>
+
+</section>
     </main>
-    <footer>
+    <!-- FOOTER: PIE DE PÁGINA -->
+<footer class="bg-[var(--surface)] border-t border-[var(--line)]
+               px-6 md:px-12 lg:px-20 py-10">
 
-    </footer>
+    <div class="flex flex-col md:flex-row
+                justify-between items-center gap-8">
+
+        <!-- Identidad del estudio -->
+        <div class="text-center md:text-left">
+
+            <h2 class="text-2xl font-extrabold text-[var(--text)]">
+                ViceWave Studio
+            </h2>
+
+            <p class="text-[var(--muted)] mt-2">
+                Experiencias digitales con alma de costa.
+            </p>
+
+        </div>
+
+        <!-- Navegación del footer -->
+        <nav aria-label="Navegación del pie de página"
+             class="flex flex-wrap justify-center gap-6">
+
+            <a href="index.html"
+               class="text-[var(--muted)] hover:text-[var(--accent)]">
+                Inicio
+            </a>
+
+            <a href="paginas/servicios.html"
+               class="text-[var(--muted)] hover:text-[var(--accent)]">
+                Servicios
+            </a>
+
+            <a href="paginas/contacto.html"
+               class="text-[var(--muted)] hover:text-[var(--accent)]">
+                Contacto
+            </a>
+
+        </nav>
+
+    </div>
+
+    <!-- Derechos de autor -->
+    <div class="border-t border-[var(--line)] mt-8 pt-6 text-center">
+
+        <p class="text-sm text-[var(--muted)]">
+            © 2026 ViceWave Studio. Todos los derechos reservados.
+        </p>
+
+    </div>
+
+</footer>
 
 </body>
 </html>
